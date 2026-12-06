@@ -16,7 +16,7 @@
     "access": "public"
   },
   "dependencies": {
-    "ws": "^8.18.3",
+    "ws": "^8.23.0",
     "zod": "3.25.76"
   },
   "exports": {
